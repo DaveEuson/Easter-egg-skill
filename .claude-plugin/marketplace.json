@@ -1,0 +1,14 @@
+{
+  "name": "euson-agent-skills",
+  "owner": {
+    "name": "Dave Euson",
+    "url": "https://github.com/DaveEuson"
+  },
+  "plugins": [
+    {
+      "name": "easter-egg",
+      "source": "./",
+      "description": "Hide a pop-culture reference in professional writing. Fans smile, everyone else reads a normal email."
+    }
+  ]
+}

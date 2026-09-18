@@ -1,0 +1,21 @@
+{
+  "name": "easter-egg",
+  "version": "1.0.0",
+  "description": "Subtly weave a pop-culture reference into a document, email, Slack message, or out-of-office reply, with a subtlety dial and a reveal note of exactly what was added.",
+  "author": {
+    "name": "Dave Euson",
+    "url": "https://github.com/DaveEuson"
+  },
+  "homepage": "https://github.com/DaveEuson/easter-egg-skill",
+  "repository": "https://github.com/DaveEuson/easter-egg-skill",
+  "license": "MIT",
+  "keywords": [
+    "easter-egg",
+    "pop-culture",
+    "email-writing",
+    "out-of-office",
+    "business-writing",
+    "tone",
+    "humor"
+  ]
+}
