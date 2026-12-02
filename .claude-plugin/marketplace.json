@@ -2,8 +2,10 @@
   "name": "euson-agent-skills",
   "owner": {
     "name": "Dave Euson",
-	"description": "Dave Euson's agent skills for media workflow and business writing.",
     "url": "https://github.com/DaveEuson"
+  },
+  "metadata": {
+    "description": "Dave Euson's agent skills for media workflow and business writing."
   },
   "plugins": [
     {
