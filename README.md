@@ -27,7 +27,7 @@ Say **"louder"** or **"subtler"** to move one notch. The source and placement st
 ## Install
 
 ```bash
-/plugin marketplace add DaveEuson/easter-egg-skill
+/plugin marketplace add DaveEuson/Easter-egg-skill
 /plugin install easter-egg@euson-agent-skills
 ```
 
